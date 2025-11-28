@@ -12,7 +12,7 @@ include_once(__DIR__ . "/../include/header.php");
     <div class="row justify-content-center">
         <div class="col-md-11">
 
-            <h5 class="text-center mb-4" style="color:#fff; background: linear-gradient(-45deg, var(--bg-dark), var(--bg-darker), var(--bg-dark))">
+            <h5 class="text-center mb-4" style="color:#000; background: linear-gradient(-45deg, var(--bg-dark), var(--bg-darker), var(--bg-dark))">
                 Listagem de Ordens de Serviço
             </h5>
 

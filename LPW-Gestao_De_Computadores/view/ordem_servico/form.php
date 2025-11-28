@@ -3,19 +3,23 @@
 <div class="my-5">
     <div>
         <div>
-            Nova Ordem de Serviço
+            <h5 class="text-center pb-4" >
+                Nova Ordem de Serviço
+            </h5>
         </div>
     </div>
 
     <form id="formOrdemServico">
 
         <div class="mb-3">
+            <p>Descrição do problema</p>
             <textarea class="form-control" name="descricao_problema" placeholder="Descrição do Problema"><?= htmlspecialchars($descricaoProblema) ?></textarea>
         </div>
 
         <div class="mb-3">
+            <p>Cliente</p>
             <select class="form-control" name="id_cliente" required>
-                <option value="">Selecione o Cliente</option>
+                <option value="" style="color: rgba(0,0,0,0.45);">Selecione o Cliente</option>
                 <?php foreach ($clientes as $c): ?>
                     <option value="<?= $c->getId() ?>" <?= ($idCliente == $c->getId()) ? 'selected' : '' ?>>
                         <?= htmlspecialchars($c->getNome()) ?>
@@ -25,6 +29,7 @@
         </div>
 
         <div class="mb-3">
+            <p>Tipo de serviço</p>
             <select class="form-control" name="id_tipo_servico" required>
                 <option value="">Selecione o Tipo de Serviço</option>
                 <?php foreach ($tiposServico as $tipo): ?>
@@ -46,6 +51,7 @@
         </div>
 
         <div class="mb-3">
+            <p>Status</p>
             <select class="form-control" id="status" name="status" required>
                 <option value="">Selecione</option>
 
